@@ -1,0 +1,5 @@
+[2026-12-10 09:02:11] Servidor local iniciado en http://localhost:8000
+[2026-12-10 09:02:14] GET /index.html 200
+[2026-12-10 09:02:15] GET /estilos.css 200
+[2026-12-10 09:02:31] GET /rutas.html 200
+[2026-12-10 09:03:02] GET /contacto.html 200
